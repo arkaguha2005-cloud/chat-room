@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236D28D9'/%3E%3Cstop offset='100%25' stop-color='%23A78BFA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M46 38a4 4 0 0 1-4 4H24l-8 8V22a4 4 0 0 1 4-4h22a4 4 0 0 1 4 4z' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>Room Not Found — DjChat</title>
+<script>
+  (function () {
+    var t = localStorage.getItem('djchat-theme') ||
+      (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #6D28D9;
+    --secondary: #8B5CF6;
+    --lavender: #A78BFA;
+    --bg: #F5F3FF;
+    --bg-gradient: radial-gradient(circle at 15% 15%, #E9E3FF 0%, #F5F3FF 50%, #EDE9FE 100%);
+    --surface: #FFFFFF;
+    --text: #231942;
+    --text-muted: #7C6FA6;
+    --border: #E4DCFA;
+    --shadow: 0 22px 50px rgba(109, 40, 217, 0.14);
+  }
+
+  [data-theme="dark"] {
+    --primary: #7C3AED;
+    --secondary: #A78BFA;
+    --lavender: #C4B5FD;
+    --bg: #110B22;
+    --bg-gradient: radial-gradient(circle at 15% 15%, #261B4A 0%, #110B22 55%, #1A1038 100%);
+    --surface: #1A1233;
+    --text: #F5F3FF;
+    --text-muted: #B4A8D9;
+    --border: #3B2D66;
+    --shadow: 0 24px 56px rgba(0, 0, 0, 0.58);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background: var(--bg);
+    background-image: var(--bg-gradient);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 36px 28px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+
+  .badge {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: 0 10px 22px rgba(109, 40, 217, 0.28);
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: 1.35rem;
+  }
+
+  p {
+    margin: 0 0 24px;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  .btn {
+    display: inline-block;
+    width: 100%;
+    padding: 13px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.94rem;
+    box-shadow: 0 10px 22px rgba(109, 40, 217, 0.25);
+    transition: transform 0.15s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">404</div>
+    <h1>Room Not Found</h1>
+    <p>That chat room or page does not exist or may have been removed.</p>
+    <a href="/" class="btn">Back to DjChat Lobby</a>
+  </div>
+</body>
+</html>
